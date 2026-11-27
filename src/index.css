@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-display {
+  font-family: 'Lalezar', 'Cairo', sans-serif;
+}
+
+.font-body {
+  font-family: 'Cairo', sans-serif;
+}
+
+.comic-border {
+  border: 3px solid #16100b;
+  box-shadow: 4px 4px 0px #16100b;
+}
+
+.comic-border-sm {
+  border: 2px solid #16100b;
+  box-shadow: 3px 3px 0px #16100b;
+}
+
+.comic-text-shadow {
+  text-shadow: 3px 3px 0px #16100b, -1px -1px 0px #16100b, 1px -1px 0px #16100b, -1px 1px 0px #16100b;
+}
+
+.comic-halftone {
+  background-image: radial-gradient(rgba(22, 16, 11, 0.22) 1.5px, transparent 1.5px);
+  background-size: 8px 8px;
+}
+
+@keyframes shake-mild {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(-1.5px, 1px) rotate(-0.4deg); }
+  50% { transform: translate(1.5px, -1px) rotate(0.4deg); }
+  75% { transform: translate(-1px, -1px) rotate(-0.2deg); }
+}
+
+.animate-title-rumble {
+  animation: shake-mild 2.6s ease-in-out infinite;
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.75); opacity: 0; }
+  70% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop-in {
+  animation: pop-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Custom scrollbar for move lists & character grids */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(22, 16, 11, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: #f59e0b;
+  border-radius: 3px;
+}
