@@ -22,7 +22,7 @@ export const CHARACTER_SPRITE_URLS: Record<string, string> = {
   roba_bekya: '/src/assets/images/char_roba_bekya_1795789327871.jpg',
   freska_seller: '/src/assets/images/char_freska_man_1795789327592.jpg',
   veg_seller: '/src/assets/images/char_veg_seller_1795789326437.jpg',
-  amin_el_shorta: '/src/assets/images/char_amin_shorta_1795789328184.jpg',
+  amin_el_shorta: '/src/assets/images/char_amin_shorta_v2.png',
 };
 
 export const STAGE_BG_URLS: Record<string, string> = {
