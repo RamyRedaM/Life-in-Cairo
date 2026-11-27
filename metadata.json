@@ -1,6 +1,6 @@
 {
   "name": "خناقة كل يوم | Cairo Daily Brawl",
-  "description": "لعبة قتال شوارع ثلاثية الأبعاد كوميدية ساخرة تحاكي يوم عادي لمواطن في شوارع القاهرة مع موسيقى مهرجانات محلية.",
+  "description": "لعبة قتال شوارع ثنائية الأبعاد كوميدية ساخرة تحاكي يوم عادي لمواطن في شوارع القاهرة مع موسيقى مهرجانات محلية.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

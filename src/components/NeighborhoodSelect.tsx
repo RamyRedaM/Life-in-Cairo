@@ -48,7 +48,7 @@ export const NeighborhoodSelect: React.FC<Props> = ({ onHoverNeighborhood }) => 
         <div className="w-20" />
       </div>
 
-      {/* Bottom Consolidated Dock (keeps 3D Cairo Map unobstructed in the center!) */}
+      {/* Bottom Consolidated Dock (keeps 2D Cairo Map unobstructed in the center!) */}
       <div className="pointer-events-auto w-full max-w-5xl mx-auto flex flex-col gap-3">
         {/* Selected District Preview Banner */}
         <div className="comic-border bg-[#1a120c]/95 p-3.5 sm:p-4 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
