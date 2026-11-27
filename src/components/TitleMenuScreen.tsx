@@ -90,7 +90,7 @@ export const TitleMenuScreen: React.FC = () => {
         )}
       </div>
 
-      {/* Center-Top Title Lockup (leaves live 3D Cairo Rooftop fighters visible!) */}
+      {/* Center-Top Title Lockup (leaves live 2D Cairo Rooftop fighters visible!) */}
       <div className="flex flex-col items-center text-center -mt-4 sm:-mt-8">
         <CairoLogoSvg compact={screen === 'menu'} />
         {screen === 'splash' && (

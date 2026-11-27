@@ -178,7 +178,7 @@ export interface NeighborhoodDef {
   hasArches?: boolean;
   hasTukTuks?: boolean;
   denseCables?: boolean;
-  mapPos: [number, number]; // x, z on stylized Cairo 3D map
+  mapPos: [number, number]; // x, z on stylized Cairo 2D map
 }
 
 export interface StageDef {

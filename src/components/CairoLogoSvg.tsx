@@ -80,7 +80,7 @@ export const CairoLogoSvg: React.FC<{ compact?: boolean }> = ({ compact = false 
         letterSpacing="3"
         fill="#fef9c3"
       >
-        CAIRO DAILY BRAWL 3D
+        CAIRO DAILY BRAWL 2D
       </text>
     </svg>
   );
