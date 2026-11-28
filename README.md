@@ -2,6 +2,8 @@
 
 # خناقة كل يوم | Cairo Daily Brawl
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
 **A dark-comedy 2D street fighting game about surviving one ordinary day in Cairo.**
 
 ![Title screen](docs/screenshots/title.jpg)
@@ -155,6 +157,16 @@ src/
 ## A Note on Tone
 
 This is a comedy about everyday situations, not about people. All characters are invented caricatures of social types, not real individuals. All brand names, shop names and logos in the game are fictional or parody. There is no blood: hits are slippers, tomatoes, stamps and dust clouds.
+
+## License
+
+Copyright (C) 2026 Ramy Reda
+
+This game is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License v3.0** as published by the Free Software Foundation.
+
+In short: you can play, study, change and share this game, but any version you share (modified or not) must also be released as open source under the GPL-3.0, with the source code available and this copyright notice kept.
+
+This program is distributed in the hope that it will be fun, but WITHOUT ANY WARRANTY. See the [LICENSE](LICENSE) file for the full text.
 
 ---
 
